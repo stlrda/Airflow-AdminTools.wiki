@@ -8,3 +8,6 @@ https://github.com/stlrda/REDB-Workflows/wiki
 https://github.com/stlrda/211Dashboard-Workflows<br/>
 https://github.com/stlrda/211Dashboard-Workflows/wiki
 
+**Each wiki page for this repository can be found below or on the "Pages" panel on the right.**\
+DAGs<br/>
+https://github.com/stlrda/Airflow-AdminTools/wiki/DAGs
